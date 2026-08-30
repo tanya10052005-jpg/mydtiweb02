@@ -1,0 +1,13 @@
+ /* selector { property: value; property: value; ....} */
+      h1 {
+        color: #8214e9e2;
+        text-align: center;
+      }
+      #wow {
+        color: #0000ff;
+        text-align: center;
+      }
+      #woo {
+        color: rgb(238, 17, 201);
+        text-align: center;
+      }
